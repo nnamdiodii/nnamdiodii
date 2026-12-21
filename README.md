@@ -1,16 +1,16 @@
-# Hi, I'm Nnamdi Odii 👋
+# Hi, I'm Nnamdi Odii
 
-**Industrial Automation & IT Engineer | Python • PLCs • AI-powered workflows**
+**Industrial Automation & Test Engineer | Python • LabVIEW •PLCs • AI-powered workflows**
 
 I work at the intersection of industrial automation, instrumentation, and software. My projects focus on using practical automation to improve monitoring, reduce repetitive work, and support better decisions.
 
-## 🔧 What I work with
+##  What I work with
 
 - **Industrial automation:** PLC logic (including Siemens LOGO!), sensors, instrumentation, and process monitoring
-- **Programming and data:** Python, sensor data acquisition, Modbus TCP, and data logging
-- **Workflow automation:** n8n, OpenAI, Google Sheets, Gmail, approval workflows, and business-process integration
+- **Programming and data:** Python,LabVIEW, sensor data acquisition, Modbus TCP, and data logging
+- **Workflow automation:** n8n, make, Zapier, OpenAI, Google Sheets, Gmail, approval workflows, and business-process integration
 
-## 🚀 Featured projects
+##  Featured projects
 
 ### [AI Customer Inquiry Automation with n8n](https://github.com/nnamdiodii/ai-customer-inquiry-automation-n8n)
 An end-to-end inquiry handling prototype that classifies customer requests, routes them to departments, logs activity, and drafts responses. Human approval, revision history, reapproval, and duplicate-email checks help keep communication controlled.
@@ -22,11 +22,11 @@ A simulated industrial pump monitoring workflow using condition thresholds, stat
 
 **Key features:** Monitoring logic · Threshold alerts · State transitions · Automated notifications
 
-## 🧪 Current engineering interests
+##  Current engineering interests
 
-I'm exploring predictive maintenance for membrane filtration systems, including sensor integration, data acquisition with Python, and the development of health-monitoring features from operating data.
+I'm exploring predictive maintenance for membrane filtration systems, including sensor integration with Siemens LOGO PLC, data acquisition with Python, and the development of health-monitoring features from operating data.
 
-## 🤝 Connect
+##  Connect
 
 - [LinkedIn](https://www.linkedin.com/in/odii-nnamdi/)
 - [GitHub projects](https://github.com/nnamdiodii?tab=repositories)
